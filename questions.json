@@ -1,0 +1,7694 @@
+{
+  "version": 1,
+  "source": "大数据测验与作业.docx",
+  "chapters": [
+    {
+      "id": 1,
+      "name": "大数据概述"
+    },
+    {
+      "id": 2,
+      "name": "Hadoop基础"
+    },
+    {
+      "id": 3,
+      "name": "HDFS测验"
+    },
+    {
+      "id": 4,
+      "name": "HBase测验"
+    },
+    {
+      "id": 5,
+      "name": "NoSQL测验"
+    },
+    {
+      "id": 6,
+      "name": "Hive测验"
+    },
+    {
+      "id": 7,
+      "name": "大数据概述作业"
+    },
+    {
+      "id": 8,
+      "name": "Hadoop作业"
+    },
+    {
+      "id": 9,
+      "name": "HDFS作业"
+    },
+    {
+      "id": 10,
+      "name": "HBase作业"
+    }
+  ],
+  "questions": [
+    {
+      "id": "1-1",
+      "chapter": 1,
+      "number": 1,
+      "type": "单选题",
+      "prompt": "当前社会中，最为突出的大数据环境是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "综合国力"
+        },
+        {
+          "key": "B",
+          "text": "自然资源"
+        },
+        {
+          "key": "C",
+          "text": "物联网"
+        },
+        {
+          "key": "D",
+          "text": "互联网"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 互联网）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-1",
+        "1-13",
+        "7-14"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-2",
+      "chapter": 1,
+      "number": 2,
+      "type": "单选题",
+      "prompt": "大数据应用需依托的新技术有(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据分析处理"
+        },
+        {
+          "key": "B",
+          "text": "智能化"
+        },
+        {
+          "key": "C",
+          "text": "大规模存储与计算"
+        },
+        {
+          "key": "D",
+          "text": "三个选项都是"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 三个选项都是）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-2",
+        "7-1"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-3",
+      "chapter": 1,
+      "number": 3,
+      "type": "单选题",
+      "prompt": "大数据的特征“多样性”指的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据类型的多样性"
+        },
+        {
+          "key": "B",
+          "text": "数据分析方法的多样性"
+        },
+        {
+          "key": "C",
+          "text": "数据存储方式的多样性"
+        },
+        {
+          "key": "D",
+          "text": "数据来源的多样性"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 数据类型的多样性）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-3",
+        "7-18"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-4",
+      "chapter": 1,
+      "number": 4,
+      "type": "单选题",
+      "prompt": "以下哪个不是大数据的“4V”特性(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "价值密度高"
+        },
+        {
+          "key": "B",
+          "text": "数据量大"
+        },
+        {
+          "key": "C",
+          "text": "处理速度快"
+        },
+        {
+          "key": "D",
+          "text": "数据类型繁多"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 价值密度高）",
+      "note": "",
+      "sources": [
+        "1-4"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "1-5",
+      "chapter": 1,
+      "number": 5,
+      "type": "单选题",
+      "prompt": "下面关于大数据安全问题，描述错误的是:(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "大数据的价值并不单纯地来源于它的用途，而更多地源自其二次利用"
+        },
+        {
+          "key": "B",
+          "text": "大数据对于国家安全没有产生影响"
+        },
+        {
+          "key": "C",
+          "text": "大数据成为国家之间博弈的新战场"
+        },
+        {
+          "key": "D",
+          "text": "对大数据的收集、处理、保存不当，会加剧数据信息泄露的风险"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 大数据对于国家安全没有产生影响）",
+      "note": "",
+      "sources": [
+        "1-5"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-6",
+      "chapter": 1,
+      "number": 6,
+      "type": "单选题",
+      "prompt": "以下哪个不是大数据的特征(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "处理速度快"
+        },
+        {
+          "key": "B",
+          "text": "价值密度低"
+        },
+        {
+          "key": "C",
+          "text": "访问时间短"
+        },
+        {
+          "key": "D",
+          "text": "数据类型繁多"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 访问时间短）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-6",
+        "7-20"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-7",
+      "chapter": 1,
+      "number": 7,
+      "type": "单选题",
+      "prompt": "以下说法错误的是?(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "大数据对传统行业有帮助"
+        },
+        {
+          "key": "B",
+          "text": "大数据是一种思维方式"
+        },
+        {
+          "key": "C",
+          "text": "大数据仅仅是讲数据的体量大"
+        },
+        {
+          "key": "D",
+          "text": "大数据会带来机器智能"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 大数据仅仅是讲数据的体量大）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-7",
+        "7-5"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-8",
+      "chapter": 1,
+      "number": 8,
+      "type": "单选题",
+      "prompt": "第3次信息化浪潮的标志是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "云计算、大数据和物联网技术的普及"
+        },
+        {
+          "key": "B",
+          "text": "个人计算机的普及"
+        },
+        {
+          "key": "C",
+          "text": "互联网的普及"
+        },
+        {
+          "key": "D",
+          "text": "人工智能的普及"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 云计算、大数据和物联网技术的普及）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-8",
+        "7-6"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-9",
+      "chapter": 1,
+      "number": 9,
+      "type": "单选题",
+      "prompt": "关于大数据应用，以下哪项是错误的？",
+      "options": [
+        {
+          "key": "A",
+          "text": "智能交通系统"
+        },
+        {
+          "key": "B",
+          "text": "传统邮件营销"
+        },
+        {
+          "key": "C",
+          "text": "金融风险管理"
+        },
+        {
+          "key": "D",
+          "text": "在线购物推荐系统"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 传统邮件营销）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-9",
+        "7-11"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-10",
+      "chapter": 1,
+      "number": 10,
+      "type": "单选题",
+      "prompt": "下列关于大数据的分析理念的说法中，错误的是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "在数据基础上倾向于全体数据而不是抽样数据。"
+        },
+        {
+          "key": "B",
+          "text": "在数据规模上强调相对数据而不是绝对数据。"
+        },
+        {
+          "key": "C",
+          "text": "在分析效果上更追究效率而不是绝对精确。"
+        },
+        {
+          "key": "D",
+          "text": "在分析方法上更注重相关分析而不是因果分析。"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 在数据规模上强调相对数据而不是绝对数据。）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-10",
+        "7-24"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-11",
+      "chapter": 1,
+      "number": 11,
+      "type": "单选题",
+      "prompt": "物联网的发展最终导致了人类社会数据量的第三次跃升，使得数据产生方式进入了(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "用户原创内容阶段"
+        },
+        {
+          "key": "B",
+          "text": "运营式系统阶段"
+        },
+        {
+          "key": "C",
+          "text": "手工创建阶段"
+        },
+        {
+          "key": "D",
+          "text": "感知式系统阶段"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 感知式系统阶段）",
+      "note": "",
+      "sources": [
+        "1-11"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "1-12",
+      "chapter": 1,
+      "number": 12,
+      "type": "单选题",
+      "prompt": "大数据的起源是(    )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "公共管理"
+        },
+        {
+          "key": "B",
+          "text": "电信"
+        },
+        {
+          "key": "C",
+          "text": "金融"
+        },
+        {
+          "key": "D",
+          "text": "互联网"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 互联网）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-12",
+        "7-19"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-14",
+      "chapter": 1,
+      "number": 14,
+      "type": "单选题",
+      "prompt": "下面关于数据的说法，错误的是(  )",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据的价值会因为不断使用而削减"
+        },
+        {
+          "key": "B",
+          "text": "数据的价值会因为不断重组而产生更大的价值"
+        },
+        {
+          "key": "C",
+          "text": "目前阶段，数据的产生不以人的意志为转移"
+        },
+        {
+          "key": "D",
+          "text": "数据的根本价值在于可以为人们找出答案"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 数据的价值会因为不断使用而削减）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-14",
+        "7-3"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-15",
+      "chapter": 1,
+      "number": 15,
+      "type": "单选题",
+      "prompt": "大数据对企业决策的影响不包括：",
+      "options": [
+        {
+          "key": "A",
+          "text": "降低决策的复杂性"
+        },
+        {
+          "key": "B",
+          "text": "增强决策的准确性"
+        },
+        {
+          "key": "C",
+          "text": "扩大决策的数据基础"
+        },
+        {
+          "key": "D",
+          "text": "提高决策速度"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 降低决策的复杂性）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-15",
+        "7-25"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-16",
+      "chapter": 1,
+      "number": 16,
+      "type": "单选题",
+      "prompt": "以下关于大数据、云计算和物联网的区别，描述错误的是:(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "物联网的发展目标是实现物物相连，应用创新是物联网发展的核心"
+        },
+        {
+          "key": "B",
+          "text": "大数据侧重于对海量数据的存储、处理与分析，从海量数据中发现价值，服务于生产和生活"
+        },
+        {
+          "key": "C",
+          "text": "云计算本质上旨在整合和优化各种IT资源并通过网络以服务的方式，廉价地提供给用户"
+        },
+        {
+          "key": "D",
+          "text": "云计算旨在从海量数据中发现价值，服务于生产和生活"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 云计算旨在从海量数据中发现价值，服务于生产和生活）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-16",
+        "7-12"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "1-17",
+      "chapter": 1,
+      "number": 17,
+      "type": "单选题",
+      "prompt": "“啤酒与尿布”的故事，体现了哪种大数据思维方式:(     )",
+      "options": [
+        {
+          "key": "A",
+          "text": "我为人人，人人为我"
+        },
+        {
+          "key": "B",
+          "text": "全样而非抽样"
+        },
+        {
+          "key": "C",
+          "text": "相关而非因果"
+        },
+        {
+          "key": "D",
+          "text": "效率而非精确"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 相关而非因果）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-17",
+        "7-21"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-18",
+      "chapter": 1,
+      "number": 18,
+      "type": "单选题",
+      "prompt": "大数据的“4V”特征中不包括：",
+      "options": [
+        {
+          "key": "A",
+          "text": "体量大（Volume）"
+        },
+        {
+          "key": "B",
+          "text": "速度快（Velocity）"
+        },
+        {
+          "key": "C",
+          "text": "价值高（Value）"
+        },
+        {
+          "key": "D",
+          "text": "种类多（Variety）"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 价值高（Value））",
+      "note": "按本课程“价值密度低”的表述选 C。不同教材可能采用 Value 或 Veracity，不应把“价值高”与“价值密度高”等同。\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "1-18",
+        "7-7"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "1-19",
+      "chapter": 1,
+      "number": 19,
+      "type": "多选题",
+      "prompt": "【多选题】人类自古以来在科学研究上先后历经了哪几种范式:(     )",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据密集型科学"
+        },
+        {
+          "key": "B",
+          "text": "计算科学"
+        },
+        {
+          "key": "C",
+          "text": "实验科学"
+        },
+        {
+          "key": "D",
+          "text": "理论科学"
+        }
+      ],
+      "mode": "multiple",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "ABCD（A. 数据密集型科学；B. 计算科学；C. 实验科学；D. 理论科学）",
+      "note": "",
+      "sources": [
+        "1-19"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-20",
+      "chapter": 1,
+      "number": 20,
+      "type": "多选题",
+      "prompt": "【多选题】人类社会的数据产生方式大致经历了哪三个阶段:(     )",
+      "options": [
+        {
+          "key": "A",
+          "text": "用户原创内容阶段"
+        },
+        {
+          "key": "B",
+          "text": "感知式系统阶段"
+        },
+        {
+          "key": "C",
+          "text": "运营式系统阶段"
+        },
+        {
+          "key": "D",
+          "text": "手工生产阶段"
+        }
+      ],
+      "mode": "multiple",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": "ABC（A. 用户原创内容阶段；B. 感知式系统阶段；C. 运营式系统阶段）",
+      "note": "",
+      "sources": [
+        "1-20"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "1-21",
+      "chapter": 1,
+      "number": 21,
+      "type": "多选题",
+      "prompt": "【多选题】云计算包括哪3种典型的服务模式:(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "PaaS(平台即服务)"
+        },
+        {
+          "key": "B",
+          "text": "SaaS(软件即服务)"
+        },
+        {
+          "key": "C",
+          "text": "IaaS(基础设施即服务)"
+        },
+        {
+          "key": "D",
+          "text": "MaaS(机器即服务)"
+        }
+      ],
+      "mode": "multiple",
+      "correct": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": "ABC（A. PaaS(平台即服务)；B. SaaS(软件即服务)；C. IaaS(基础设施即服务)）",
+      "note": "",
+      "sources": [
+        "1-21"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "1-22",
+      "chapter": 1,
+      "number": 22,
+      "type": "多选题",
+      "prompt": "【多选题】云计算的主要优点是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "初期投入大，需要用户自己维护"
+        },
+        {
+          "key": "B",
+          "text": "后期免维护，使用成本低"
+        },
+        {
+          "key": "C",
+          "text": "初期零成本，瞬时可获得"
+        },
+        {
+          "key": "D",
+          "text": "在供应IT资源量方面“予取予求”"
+        }
+      ],
+      "mode": "multiple",
+      "correct": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "BCD（教材口径）",
+      "note": "教材将免维护、零初期投入、弹性供给作简化描述；实际不代表云服务免费或用户完全无需运维。",
+      "sources": [
+        "1-22"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-23",
+      "chapter": 1,
+      "number": 23,
+      "type": "多选题",
+      "prompt": "【多选题】传统的IT资源获取方式的主要缺点是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "IT资源供应量无限"
+        },
+        {
+          "key": "B",
+          "text": "初期成本高，建设周期长"
+        },
+        {
+          "key": "C",
+          "text": "IT资源供应量有限"
+        },
+        {
+          "key": "D",
+          "text": "后期需要自己维护，使用成本高"
+        }
+      ],
+      "mode": "multiple",
+      "correct": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "BCD（B. 初期成本高，建设周期长；C. IT资源供应量有限；D. 后期需要自己维护，使用成本高）",
+      "note": "",
+      "sources": [
+        "1-23"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-24",
+      "chapter": 1,
+      "number": 24,
+      "type": "多选题",
+      "prompt": "【多选题】信息科技为大数据时代提供技术支撑，主要体现在哪三个方面:(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "量子计算机全面普及"
+        },
+        {
+          "key": "B",
+          "text": "CPU处理能力大幅提升"
+        },
+        {
+          "key": "C",
+          "text": "网络带宽不断增加"
+        },
+        {
+          "key": "D",
+          "text": "存储设备容量不断增加"
+        }
+      ],
+      "mode": "multiple",
+      "correct": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "BCD（B. CPU处理能力大幅提升；C. 网络带宽不断增加；D. 存储设备容量不断增加）",
+      "note": "",
+      "sources": [
+        "1-24"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "1-25",
+      "chapter": 1,
+      "number": 25,
+      "type": "多选题",
+      "prompt": "【多选题】数据的类型主要包括(     )",
+      "options": [
+        {
+          "key": "A",
+          "text": "图片"
+        },
+        {
+          "key": "B",
+          "text": "视频"
+        },
+        {
+          "key": "C",
+          "text": "音频"
+        },
+        {
+          "key": "D",
+          "text": "文本"
+        }
+      ],
+      "mode": "multiple",
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "ABCD（A. 图片；B. 视频；C. 音频；D. 文本）",
+      "note": "",
+      "sources": [
+        "1-25"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-1",
+      "chapter": 2,
+      "number": 1,
+      "type": "单选题",
+      "prompt": "完全分布式模式，各节点之间设置(   )，将各个从节点生成的公钥添加到主节点的信任列表。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hadoop"
+        },
+        {
+          "key": "B",
+          "text": "HDFS"
+        },
+        {
+          "key": "C",
+          "text": "JDK"
+        },
+        {
+          "key": "D",
+          "text": "SSH"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. SSH）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-1",
+        "8-15"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-2",
+      "chapter": 2,
+      "number": 2,
+      "type": "单选题",
+      "prompt": "Hadoop的分布式文件系统(HDFS)的设计目标是为了什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "处理小型数据集"
+        },
+        {
+          "key": "B",
+          "text": "处理实时数据流"
+        },
+        {
+          "key": "C",
+          "text": "保证数据的强一致性"
+        },
+        {
+          "key": "D",
+          "text": "处理大型数据集"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 处理大型数据集）",
+      "note": "",
+      "sources": [
+        "2-2"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "2-3",
+      "chapter": 2,
+      "number": 3,
+      "type": "单选题",
+      "prompt": "在Hadoop生态系统中，哪个组件用于日志收集?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oozie"
+        },
+        {
+          "key": "B",
+          "text": "Hive"
+        },
+        {
+          "key": "C",
+          "text": "HBase"
+        },
+        {
+          "key": "D",
+          "text": "Flume"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. Flume）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-3",
+        "8-25"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-4",
+      "chapter": 2,
+      "number": 4,
+      "type": "单选题",
+      "prompt": "Hadoop最初是由哪家公司开发的?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Microsoft"
+        },
+        {
+          "key": "B",
+          "text": "Google"
+        },
+        {
+          "key": "C",
+          "text": "Yahoo"
+        },
+        {
+          "key": "D",
+          "text": "Apache Software Foundation"
+        }
+      ],
+      "mode": "review",
+      "correct": [],
+      "answer": "无严格正确项；若必须选公司，C 最接近",
+      "note": "题目问“公司”，Apache Software Foundation 是基金会。Hadoop 源自 Nutch，早期开发者包括 Doug Cutting、Mike Cafarella，Yahoo 支持了早期开发。原卷 D 得分、作业中同题选 Apache 得分，并不使题干严谨。\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-4",
+        "8-9"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-5",
+      "chapter": 2,
+      "number": 5,
+      "type": "单选题",
+      "prompt": "Hadoop的作者是下面哪一位(   )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Grace Hopper"
+        },
+        {
+          "key": "B",
+          "text": "Doug cutting"
+        },
+        {
+          "key": "C",
+          "text": "Martin Fowler"
+        },
+        {
+          "key": "D",
+          "text": "Kent Beck"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. Doug cutting）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-5",
+        "8-4"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-6",
+      "chapter": 2,
+      "number": 6,
+      "type": "单选题",
+      "prompt": "Hadoop的分布式文件系统(HDFS)的主要作用是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "存储大量数据"
+        },
+        {
+          "key": "B",
+          "text": "运行MapReduce任务"
+        },
+        {
+          "key": "C",
+          "text": "执行数据查询"
+        },
+        {
+          "key": "D",
+          "text": "管理集群计算资源"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 存储大量数据）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-6",
+        "8-20"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "2-7",
+      "chapter": 2,
+      "number": 7,
+      "type": "单选题",
+      "prompt": "以下哪个不是Hadoop生态系统中的组件?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pig"
+        },
+        {
+          "key": "B",
+          "text": "Spark"
+        },
+        {
+          "key": "C",
+          "text": "Flink"
+        },
+        {
+          "key": "D",
+          "text": "Hadoop Common"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（本课程预期）；严格说题干有歧义",
+      "note": "同知识点 Hadoop 作业第3题的平台答案为 Flink。Spark 与 Flink 均为独立项目且均可集成 Hadoop，生态边界不是严格排他的分类。\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-7",
+        "8-3"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-8",
+      "chapter": 2,
+      "number": 8,
+      "type": "单选题",
+      "prompt": "下列哪项通常是集群的最主要瓶颈(    )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "内存"
+        },
+        {
+          "key": "B",
+          "text": "磁盘IO"
+        },
+        {
+          "key": "C",
+          "text": "CPU"
+        },
+        {
+          "key": "D",
+          "text": "网络"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（本课程常用口径）",
+      "note": "瓶颈取决于负载、硬件和网络，不能对所有集群一概而论。\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-8",
+        "8-6"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-9",
+      "chapter": 2,
+      "number": 9,
+      "type": "单选题",
+      "prompt": "在一台机器上用软件模拟多节点集群，这是Hadoop的哪种安装方式(   )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "单机"
+        },
+        {
+          "key": "B",
+          "text": "联机"
+        },
+        {
+          "key": "C",
+          "text": "完全分布"
+        },
+        {
+          "key": "D",
+          "text": "伪分布"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 伪分布）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-9",
+        "8-14"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-10",
+      "chapter": 2,
+      "number": 10,
+      "type": "单选题",
+      "prompt": "下列选项中不是hadoop特点的是(    )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "可靠性"
+        },
+        {
+          "key": "B",
+          "text": "高效率"
+        },
+        {
+          "key": "C",
+          "text": "扩容能力"
+        },
+        {
+          "key": "D",
+          "text": "成本高"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 成本高）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-10",
+        "8-7"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-11",
+      "chapter": 2,
+      "number": 11,
+      "type": "单选题",
+      "prompt": "Hadoop的YARN架构中，NodeManager的主要职责是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "管理单个节点上的资源和任务"
+        },
+        {
+          "key": "B",
+          "text": "监控和维护集群节点"
+        },
+        {
+          "key": "C",
+          "text": "调度MapReduce作业"
+        },
+        {
+          "key": "D",
+          "text": "管理集群资源"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 管理单个节点上的资源和任务）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-11",
+        "8-5"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "2-12",
+      "chapter": 2,
+      "number": 12,
+      "type": "单选题",
+      "prompt": "Hadoop的HDFS中，副本策略的默认值是多少?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "2"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 3）",
+      "note": "",
+      "sources": [
+        "2-12"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "2-13",
+      "chapter": 2,
+      "number": 13,
+      "type": "单选题",
+      "prompt": "下列关于MapReduce说法不正确的是(    )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "MapReduce是一种计算框架"
+        },
+        {
+          "key": "B",
+          "text": "MapReduce来源于google的学术论文"
+        },
+        {
+          "key": "C",
+          "text": "MapReduce隐藏了并行计算的细节，方便使用"
+        },
+        {
+          "key": "D",
+          "text": "MapReduce程序只能用java语言编写"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. MapReduce程序只能用java语言编写）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-13",
+        "8-2"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "2-14",
+      "chapter": 2,
+      "number": 14,
+      "type": "单选题",
+      "prompt": "Hadoop安装运行在多台主机上，构成一个真实的hadoop集群，在所有的节点上都安装JDK和hadoop，相互通过高速局域网连接，这是Hadoop哪种安装方式(   )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "单机"
+        },
+        {
+          "key": "B",
+          "text": "虚拟分布"
+        },
+        {
+          "key": "C",
+          "text": "联机"
+        },
+        {
+          "key": "D",
+          "text": "完全分布"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 完全分布）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-14",
+        "8-11"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-15",
+      "chapter": 2,
+      "number": 15,
+      "type": "单选题",
+      "prompt": "在Hadoop中，数据的容错性主要通过什么机制实现?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据加密"
+        },
+        {
+          "key": "B",
+          "text": "数据冗余"
+        },
+        {
+          "key": "C",
+          "text": "数据索引"
+        },
+        {
+          "key": "D",
+          "text": "数据压缩"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 数据冗余）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-15",
+        "8-17"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-16",
+      "chapter": 2,
+      "number": 16,
+      "type": "单选题",
+      "prompt": "Hadoop的核心组件不包括以下哪一项?",
+      "options": [
+        {
+          "key": "A",
+          "text": "YARN"
+        },
+        {
+          "key": "B",
+          "text": "MapReduce"
+        },
+        {
+          "key": "C",
+          "text": "HDFS"
+        },
+        {
+          "key": "D",
+          "text": "HBase"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. HBase）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-16",
+        "8-18"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "2-17",
+      "chapter": 2,
+      "number": 17,
+      "type": "单选题",
+      "prompt": "Hadoop的HDFS是如何保证数据可靠性的?",
+      "options": [
+        {
+          "key": "A",
+          "text": "通过数据压缩"
+        },
+        {
+          "key": "B",
+          "text": "通过数据加密"
+        },
+        {
+          "key": "C",
+          "text": "通过并行计算"
+        },
+        {
+          "key": "D",
+          "text": "通过数据副本"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 通过数据副本）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-17",
+        "8-23"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "2-18",
+      "chapter": 2,
+      "number": 18,
+      "type": "单选题",
+      "prompt": "Hadoop集群中Namenode的作用是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "调度MapReduce作业"
+        },
+        {
+          "key": "B",
+          "text": "管理数据存储"
+        },
+        {
+          "key": "C",
+          "text": "执行数据查询"
+        },
+        {
+          "key": "D",
+          "text": "管理集群资源"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 管理数据存储）",
+      "note": "NameNode 管理文件系统命名空间和数据块映射；实际数据块由 DataNode 保存。[S1]\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-18",
+        "8-22"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "2-19",
+      "chapter": 2,
+      "number": 19,
+      "type": "单选题",
+      "prompt": "Hadoop的HDFS是如何实现数据高可用性的?",
+      "options": [
+        {
+          "key": "A",
+          "text": "通过数据压缩"
+        },
+        {
+          "key": "B",
+          "text": "通过数据加密"
+        },
+        {
+          "key": "C",
+          "text": "通过数据去重"
+        },
+        {
+          "key": "D",
+          "text": "通过数据副本"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 通过数据副本）",
+      "note": "本题问数据副本带来的可用性；NameNode 服务高可用还涉及主备切换，不能混为一谈。[S1]\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-19",
+        "8-8"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "2-20",
+      "chapter": 2,
+      "number": 20,
+      "type": "单选题",
+      "prompt": "以下哪个不是Hadoop生态系统中的数据分析工具?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hive"
+        },
+        {
+          "key": "B",
+          "text": "Impala"
+        },
+        {
+          "key": "C",
+          "text": "Elasticsearch"
+        },
+        {
+          "key": "D",
+          "text": "Pig"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（本课程分类）",
+      "note": "Elasticsearch 也具有搜索和分析能力，本题按所列课程中的传统 Hadoop 分析工具分类作答。\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "2-20",
+        "8-10"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "3-1",
+      "chapter": 3,
+      "number": 1,
+      "type": "单选题",
+      "prompt": "HDFS中，哪个组件负责存储实际的数据?",
+      "options": [
+        {
+          "key": "A",
+          "text": "TaskTracker"
+        },
+        {
+          "key": "B",
+          "text": "JobTracker"
+        },
+        {
+          "key": "C",
+          "text": "DataNode"
+        },
+        {
+          "key": "D",
+          "text": "NameNode"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. DataNode）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-1",
+        "9-16",
+        "9-24",
+        "3-4",
+        "8-21"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-2",
+      "chapter": 3,
+      "number": 2,
+      "type": "单选题",
+      "prompt": "在HDFS中，文件的元数据包括(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "所有上述选项"
+        },
+        {
+          "key": "B",
+          "text": "数据块位置"
+        },
+        {
+          "key": "C",
+          "text": "文件名"
+        },
+        {
+          "key": "D",
+          "text": "文件大小"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 所有上述选项）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-2",
+        "9-22"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-3",
+      "chapter": 3,
+      "number": 3,
+      "type": "单选题",
+      "prompt": "HDFS的架构中，负责管理文件系统的命名空间和客户端访问的是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "DataNode"
+        },
+        {
+          "key": "B",
+          "text": "TaskTracker"
+        },
+        {
+          "key": "C",
+          "text": "NameNode"
+        },
+        {
+          "key": "D",
+          "text": "JobTracker"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. NameNode）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-3",
+        "9-25"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-5",
+      "chapter": 3,
+      "number": 5,
+      "type": "单选题",
+      "prompt": "关于HDFS的文件写入，正确的是(    )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "默认将文件块复制成三份存放"
+        },
+        {
+          "key": "B",
+          "text": "复制的文件块默认都存在同一机架上"
+        },
+        {
+          "key": "C",
+          "text": "支持多用户对同一文件的写操作"
+        },
+        {
+          "key": "D",
+          "text": "用户可以在文件任意位置进行修改"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 默认将文件块复制成三份存放）",
+      "note": "",
+      "sources": [
+        "3-5"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-6",
+      "chapter": 3,
+      "number": 6,
+      "type": "单选题",
+      "prompt": "在HDFS中，文件被分割成多个数据块，这些块的默认大小是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "128MB"
+        },
+        {
+          "key": "B",
+          "text": "128KB"
+        },
+        {
+          "key": "C",
+          "text": "256MB"
+        },
+        {
+          "key": "D",
+          "text": "64MB"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 128MB）",
+      "note": "按 Hadoop 2.x/3.x 常用默认配置作答；块大小可配置，早期 Hadoop 版本曾默认 64MB。\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-6",
+        "9-8"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-7",
+      "chapter": 3,
+      "number": 7,
+      "type": "单选题",
+      "prompt": "关于分布式文件系统的特点的说法错误的是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "以上都不是"
+        },
+        {
+          "key": "B",
+          "text": "易扩充"
+        },
+        {
+          "key": "C",
+          "text": "可靠性高"
+        },
+        {
+          "key": "D",
+          "text": "并行高"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 以上都不是）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-7",
+        "9-7"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "3-8",
+      "chapter": 3,
+      "number": 8,
+      "type": "单选题",
+      "prompt": "在HDFS中，每个数据块会有多个副本，副本因子默认是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "2"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 3）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-8",
+        "9-9"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-9",
+      "chapter": 3,
+      "number": 9,
+      "type": "单选题",
+      "prompt": "在HDFS中，以下哪个命令用于将本地文件系统上的文件复制到HDFS?",
+      "options": [
+        {
+          "key": "A",
+          "text": "-put"
+        },
+        {
+          "key": "B",
+          "text": "-tail"
+        },
+        {
+          "key": "C",
+          "text": "-get"
+        },
+        {
+          "key": "D",
+          "text": "-cat"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. -put）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-9",
+        "9-18"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-10",
+      "chapter": 3,
+      "number": 10,
+      "type": "单选题",
+      "prompt": "下列哪个不是HDFS的组成部分(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "NameNode"
+        },
+        {
+          "key": "B",
+          "text": "SecondaryNameNode"
+        },
+        {
+          "key": "C",
+          "text": "JobTracker"
+        },
+        {
+          "key": "D",
+          "text": "DataNode"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. JobTracker）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-10",
+        "9-2"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-11",
+      "chapter": 3,
+      "number": 11,
+      "type": "单选题",
+      "prompt": "在HDFS中，客户端如何知道数据块的位置?",
+      "options": [
+        {
+          "key": "A",
+          "text": "通过NameNode查询"
+        },
+        {
+          "key": "B",
+          "text": "客户端自己计算"
+        },
+        {
+          "key": "C",
+          "text": "数据块位置是透明的"
+        },
+        {
+          "key": "D",
+          "text": "通过DataNode查询"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 通过NameNode查询）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-11",
+        "9-12"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-12",
+      "chapter": 3,
+      "number": 12,
+      "type": "单选题",
+      "prompt": "Client在HDFS上进行文件写入时，(    )负责将文件划分为多个Block，根据DataNode的地址信息，按顺序写入到每一个DataNode块。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Namenode"
+        },
+        {
+          "key": "B",
+          "text": "Datanode"
+        },
+        {
+          "key": "C",
+          "text": "Client"
+        },
+        {
+          "key": "D",
+          "text": "Secondary namenode"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. Client）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-12",
+        "9-13"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-13",
+      "chapter": 3,
+      "number": 13,
+      "type": "单选题",
+      "prompt": "关于HDFS(Hadoop Distributed File System)的说法错误的是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "HDFS能够容错和自我修复"
+        },
+        {
+          "key": "B",
+          "text": "HDFS适合于实时数据处理"
+        },
+        {
+          "key": "C",
+          "text": "HDFS是一个分布式文件系统"
+        },
+        {
+          "key": "D",
+          "text": "HDFS能够提供高吞吐量的数据访问"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. HDFS适合于实时数据处理）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-13",
+        "9-10"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-14",
+      "chapter": 3,
+      "number": 14,
+      "type": "单选题",
+      "prompt": "在HDFS中，客户端想要读取一个文件时，首先需要(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "从NameNode获取数据块的位置信息"
+        },
+        {
+          "key": "B",
+          "text": "向DataNode发送读取请求"
+        },
+        {
+          "key": "C",
+          "text": "从DataNode获取数据块的位置信息"
+        },
+        {
+          "key": "D",
+          "text": "直接从DataNode读取数据"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 从NameNode获取数据块的位置信息）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-14",
+        "9-23"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-15",
+      "chapter": 3,
+      "number": 15,
+      "type": "单选题",
+      "prompt": "在HDFS中，以下哪个命令用于创建目录(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "-tail"
+        },
+        {
+          "key": "B",
+          "text": "-mkdir"
+        },
+        {
+          "key": "C",
+          "text": "-get"
+        },
+        {
+          "key": "D",
+          "text": "-put"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. -mkdir）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-15",
+        "9-17"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-16",
+      "chapter": 3,
+      "number": 16,
+      "type": "单选题",
+      "prompt": "在HDFS中，文件被分割成多个什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "目录"
+        },
+        {
+          "key": "B",
+          "text": "数据节点"
+        },
+        {
+          "key": "C",
+          "text": "文件块"
+        },
+        {
+          "key": "D",
+          "text": "文件系统"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 文件块）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-16",
+        "9-11"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-17",
+      "chapter": 3,
+      "number": 17,
+      "type": "单选题",
+      "prompt": "关于SecondaryNameNode下面哪项是正确的(      )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "它的目的是帮助NameNode合并编辑日志，减轻NameNode工作压力"
+        },
+        {
+          "key": "B",
+          "text": "它对内存没有要求"
+        },
+        {
+          "key": "C",
+          "text": "它是NameNode的热备"
+        },
+        {
+          "key": "D",
+          "text": "SecondaryNameNode应与NameNode部署到一个节点"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 它的目的是帮助NameNode合并编辑日志，减轻NameNode工作压力）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-17",
+        "9-20"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-18",
+      "chapter": 3,
+      "number": 18,
+      "type": "单选题",
+      "prompt": "下列关于HDFS写入数据的流程描述错误的是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "NameNode返回数据块的存储位置"
+        },
+        {
+          "key": "B",
+          "text": "客户端向NameNode请求写入数据"
+        },
+        {
+          "key": "C",
+          "text": "数据被写入后，DataNode会复制给其他DataNode创建副本"
+        },
+        {
+          "key": "D",
+          "text": "客户端直接写入DataNode"
+        }
+      ],
+      "mode": "review",
+      "correct": [],
+      "answer": "无唯一错误项（平台答案 D 不严谨）",
+      "note": "客户端先向 NameNode 请求并取得目标节点信息，随后直接向首个 DataNode 发送数据，DataNode 之间通过管道传递数据。因此 D 本身是正确描述；C 若指整块写完后才复制，也不准确，管道可边接收边转发。[S1]\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-18",
+        "9-3"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "3-19",
+      "chapter": 3,
+      "number": 19,
+      "type": "单选题",
+      "prompt": "在HDFS中，以下哪个命令用于查看文件内容(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "-cat"
+        },
+        {
+          "key": "B",
+          "text": "-ls"
+        },
+        {
+          "key": "C",
+          "text": "-tail"
+        },
+        {
+          "key": "D",
+          "text": "-get"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. -cat）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-19",
+        "9-21"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "3-20",
+      "chapter": 3,
+      "number": 20,
+      "type": "单选题",
+      "prompt": "下面与HDFS类似的框架是(    )?",
+      "options": [
+        {
+          "key": "A",
+          "text": "NTFS"
+        },
+        {
+          "key": "B",
+          "text": "GFS"
+        },
+        {
+          "key": "C",
+          "text": "FAT32"
+        },
+        {
+          "key": "D",
+          "text": "EXT3"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. GFS）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "3-20",
+        "9-15"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-1",
+      "chapter": 4,
+      "number": 1,
+      "type": "单选题",
+      "prompt": "在HBase中，如何实现数据的版本控制?",
+      "options": [
+        {
+          "key": "A",
+          "text": "通过列族"
+        },
+        {
+          "key": "B",
+          "text": "通过时间戳"
+        },
+        {
+          "key": "C",
+          "text": "通过列"
+        },
+        {
+          "key": "D",
+          "text": "通过RowKey"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 通过时间戳）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-1",
+        "10-13"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-2",
+      "chapter": 4,
+      "number": 2,
+      "type": "单选题",
+      "prompt": "HBase的Compaction操作是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据清理"
+        },
+        {
+          "key": "B",
+          "text": "数据压缩"
+        },
+        {
+          "key": "C",
+          "text": "数据合并"
+        },
+        {
+          "key": "D",
+          "text": "数据去重"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 数据合并）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-2",
+        "10-2"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-3",
+      "chapter": 4,
+      "number": 3,
+      "type": "单选题",
+      "prompt": "HBase的HFile是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "索引文件"
+        },
+        {
+          "key": "B",
+          "text": "日志文件"
+        },
+        {
+          "key": "C",
+          "text": "配置文件"
+        },
+        {
+          "key": "D",
+          "text": "数据存储文件"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 数据存储文件）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-3",
+        "10-9"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-4",
+      "chapter": 4,
+      "number": 4,
+      "type": "单选题",
+      "prompt": "HBase是一个开源的分布式数据库，它基于什么模型?",
+      "options": [
+        {
+          "key": "A",
+          "text": "关系模型"
+        },
+        {
+          "key": "B",
+          "text": "层次模型"
+        },
+        {
+          "key": "C",
+          "text": "非关系模型"
+        },
+        {
+          "key": "D",
+          "text": "面向对象模型"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 非关系模型）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-4",
+        "10-20",
+        "4-9"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-5",
+      "chapter": 4,
+      "number": 5,
+      "type": "单选题",
+      "prompt": "HBase的get操作是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据更新操作"
+        },
+        {
+          "key": "B",
+          "text": "数据删除操作"
+        },
+        {
+          "key": "C",
+          "text": "全表扫描操作"
+        },
+        {
+          "key": "D",
+          "text": "单行查询操作"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 单行查询操作）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-5",
+        "10-19"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-6",
+      "chapter": 4,
+      "number": 6,
+      "type": "单选题",
+      "prompt": "HBase的put操作是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据更新操作"
+        },
+        {
+          "key": "B",
+          "text": "数据备份操作"
+        },
+        {
+          "key": "C",
+          "text": "数据删除操作"
+        },
+        {
+          "key": "D",
+          "text": "数据查询操作"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 数据更新操作）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-6",
+        "10-4"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-7",
+      "chapter": 4,
+      "number": 7,
+      "type": "单选题",
+      "prompt": "关于HBase底层数据存储的说法正确的是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "HDFS"
+        },
+        {
+          "key": "B",
+          "text": "MapReduce"
+        },
+        {
+          "key": "C",
+          "text": "Hive"
+        },
+        {
+          "key": "D",
+          "text": "Spark"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. HDFS）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-7",
+        "10-18"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-8",
+      "chapter": 4,
+      "number": 8,
+      "type": "单选题",
+      "prompt": "HBase的WAL(Write-Ahead Log)机制是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据恢复机制"
+        },
+        {
+          "key": "B",
+          "text": "数据压缩机制"
+        },
+        {
+          "key": "C",
+          "text": "数据同步机制"
+        },
+        {
+          "key": "D",
+          "text": "数据备份机制"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 数据恢复机制）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-8",
+        "10-16"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-10",
+      "chapter": 4,
+      "number": 10,
+      "type": "单选题",
+      "prompt": "HBase的RegionServer是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "用户认证服务器"
+        },
+        {
+          "key": "B",
+          "text": "集群管理服务器"
+        },
+        {
+          "key": "C",
+          "text": "数据存储服务器"
+        },
+        {
+          "key": "D",
+          "text": "数据查询服务器"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 数据存储服务器）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-10",
+        "10-12"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-11",
+      "chapter": 4,
+      "number": 11,
+      "type": "单选题",
+      "prompt": "HBase的HLog是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据存储文件"
+        },
+        {
+          "key": "B",
+          "text": "索引文件"
+        },
+        {
+          "key": "C",
+          "text": "日志文件"
+        },
+        {
+          "key": "D",
+          "text": "配置文件"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 日志文件）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-11",
+        "10-11"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-12",
+      "chapter": 4,
+      "number": 12,
+      "type": "单选题",
+      "prompt": "HBase的Master Server主要负责哪些功能?",
+      "options": [
+        {
+          "key": "A",
+          "text": "用户认证"
+        },
+        {
+          "key": "B",
+          "text": "集群管理"
+        },
+        {
+          "key": "C",
+          "text": "数据存储"
+        },
+        {
+          "key": "D",
+          "text": "数据查询"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 集群管理）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-12",
+        "10-3"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-13",
+      "chapter": 4,
+      "number": 13,
+      "type": "单选题",
+      "prompt": "HBase的访问接口主要包括哪几种?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thrift Gateway"
+        },
+        {
+          "key": "B",
+          "text": "以上都是"
+        },
+        {
+          "key": "C",
+          "text": "ShellI"
+        },
+        {
+          "key": "D",
+          "text": "Java API"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 以上都是）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-13",
+        "10-15"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-14",
+      "chapter": 4,
+      "number": 14,
+      "type": "单选题",
+      "prompt": "HBase的scan操作是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "范围查询操作"
+        },
+        {
+          "key": "B",
+          "text": "全表扫描操作"
+        },
+        {
+          "key": "C",
+          "text": "单行查询操作"
+        },
+        {
+          "key": "D",
+          "text": "数据更新操作"
+        }
+      ],
+      "mode": "either",
+      "correct": [
+        "A",
+        "B"
+      ],
+      "answer": "A、B 均可（取决于扫描范围）",
+      "note": "Scan 可指定起止行进行范围扫描；不指定边界时可全表扫描。若按平台本题口径选 B，不能由此认定 A 错误。[S2]\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-14",
+        "10-8"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-15",
+      "chapter": 4,
+      "number": 15,
+      "type": "单选题",
+      "prompt": "HBase的Split操作是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "列簇的分裂"
+        },
+        {
+          "key": "B",
+          "text": "表的分裂"
+        },
+        {
+          "key": "C",
+          "text": "行的分裂"
+        },
+        {
+          "key": "D",
+          "text": "StoreFile的分裂"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（选项中最接近）",
+      "note": "准确说是一个 Region 分裂成两个 Region，仍属于同一张表；并非创建两张新表。[S2]\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-15",
+        "10-6"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-16",
+      "chapter": 4,
+      "number": 16,
+      "type": "单选题",
+      "prompt": "HBase的delete操作是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据删除操作"
+        },
+        {
+          "key": "B",
+          "text": "数据更新操作"
+        },
+        {
+          "key": "C",
+          "text": "数据备份操作"
+        },
+        {
+          "key": "D",
+          "text": "数据查询操作"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 数据删除操作）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-16",
+        "10-5"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-17",
+      "chapter": 4,
+      "number": 17,
+      "type": "单选题",
+      "prompt": "HBase支持的查询操作有哪些?",
+      "options": [
+        {
+          "key": "A",
+          "text": "以上都是"
+        },
+        {
+          "key": "B",
+          "text": "全表扫描"
+        },
+        {
+          "key": "C",
+          "text": "点查询"
+        },
+        {
+          "key": "D",
+          "text": "范围查询"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 以上都是）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-17",
+        "10-7"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-18",
+      "chapter": 4,
+      "number": 18,
+      "type": "单选题",
+      "prompt": "HBase的Flush操作是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据的备份操作"
+        },
+        {
+          "key": "B",
+          "text": "将磁盘中的数据写入内存"
+        },
+        {
+          "key": "C",
+          "text": "数据的恢复操作"
+        },
+        {
+          "key": "D",
+          "text": "将内存中的数据写入磁盘"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 将内存中的数据写入磁盘）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-18",
+        "10-1"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-19",
+      "chapter": 4,
+      "number": 19,
+      "type": "单选题",
+      "prompt": "关于HBase描述错误的说法是(      )",
+      "options": [
+        {
+          "key": "A",
+          "text": "是一种NoSQL数据库"
+        },
+        {
+          "key": "B",
+          "text": "不是开源的"
+        },
+        {
+          "key": "C",
+          "text": "是面向列的"
+        },
+        {
+          "key": "D",
+          "text": "是分布式的"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 不是开源的）",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-19",
+        "10-10"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-20",
+      "chapter": 4,
+      "number": 20,
+      "type": "单选题",
+      "prompt": "HBase与传统关系数据库相比，以下哪项不是HBase的优势?",
+      "options": [
+        {
+          "key": "A",
+          "text": "高扩展性"
+        },
+        {
+          "key": "B",
+          "text": "高性能"
+        },
+        {
+          "key": "C",
+          "text": "灵活的数据模型"
+        },
+        {
+          "key": "D",
+          "text": "强一致性"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（“相较关系数据库不独有”之意）",
+      "note": "HBase 支持强一致性读写，不能解释成“HBase 不保证强一致性”。这里 D 只能理解为强一致性并非其相对于传统关系数据库的独有优势。[S2][S3]\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-20",
+        "10-14"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-21",
+      "chapter": 4,
+      "number": 21,
+      "type": "判断题",
+      "prompt": "HBase的数据可以通过Hive进行查询。(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-21",
+        "10-30"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-22",
+      "chapter": 4,
+      "number": 22,
+      "type": "判断题",
+      "prompt": "HBase的RowKey设计应该尽可能短以节省存储空间。(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对（在满足访问需求的前提下）",
+      "note": "官方建议 RowKey 在合理且满足 Get/Scan 需求的前提下尽量短；长度还需兼顾分布和查询模式。原句可作合理设计建议，平台判“错”过于绝对；若要求无条件越短越好，则不成立。[S2]\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-22",
+        "10-31"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-23",
+      "chapter": 4,
+      "number": 23,
+      "type": "判断题",
+      "prompt": "HBase的put操作可以用来向表中添加新行或更新现有行的数据。(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-23",
+        "10-29"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-24",
+      "chapter": 4,
+      "number": 24,
+      "type": "判断题",
+      "prompt": "HBase的数据模型中，RowKey是行的唯一标识符，必须保证其唯一性。(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-24",
+        "10-34"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-25",
+      "chapter": 4,
+      "number": 25,
+      "type": "判断题",
+      "prompt": "HBase支持SQL查询语言。(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "错（指 HBase 原生接口）",
+      "note": "HBase 原生不直接提供通用 SQL 接口；可通过 Hive 等集成层访问，不能据此说整个生态完全不能查询 SQL。\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-25",
+        "10-24"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-26",
+      "chapter": 4,
+      "number": 26,
+      "type": "判断题",
+      "prompt": "HBase的Region是表的水平切片，每个Region负责存储表的一部分数据。(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-26",
+        "10-25"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-27",
+      "chapter": 4,
+      "number": 27,
+      "type": "判断题",
+      "prompt": "HBase的WAL(Write-Ahead Log)机制是用来进行数据恢复的。(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-27",
+        "10-35"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-28",
+      "chapter": 4,
+      "number": 28,
+      "type": "判断题",
+      "prompt": "HBase的数据存储格式是关系型数据库格式。(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "错",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-28",
+        "10-22"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-29",
+      "chapter": 4,
+      "number": 29,
+      "type": "判断题",
+      "prompt": "HBase可以直接在单机上运行，不需要依赖Hadoop生态系统。(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "错（就整句话而言）",
+      "note": "HBase 可单机运行，也可在 standalone 模式使用本地文件系统；但“不需要依赖 Hadoop 生态系统”若指完全不使用 Hadoop 相关库则不成立。不要记成“HBase 必须连接 HDFS 集群”。[S2]\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-29",
+        "10-36"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "4-30",
+      "chapter": 4,
+      "number": 30,
+      "type": "判断题",
+      "prompt": "HBase的Flush操作是将内存中的数据写入到磁盘上的StoreFile。(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "\n同题已合并，保留本题的选项顺序；不同题型或考查角度不作重复删除。",
+      "sources": [
+        "4-30",
+        "10-28"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-1",
+      "chapter": 5,
+      "number": 1,
+      "type": "单选题",
+      "prompt": "在NoSQL数据库中，以下哪个概念与数据的最终一致性有关?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ACID属性"
+        },
+        {
+          "key": "B",
+          "text": "BASE理论"
+        },
+        {
+          "key": "C",
+          "text": "CAP定理"
+        },
+        {
+          "key": "D",
+          "text": "数据备份"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. BASE理论）",
+      "note": "",
+      "sources": [
+        "5-1"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-2",
+      "chapter": 5,
+      "number": 2,
+      "type": "单选题",
+      "prompt": "NoSQL数据库兴起的主要原因是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "应对大数据的挑战"
+        },
+        {
+          "key": "B",
+          "text": "处理结构化数据"
+        },
+        {
+          "key": "C",
+          "text": "增强SQL查询性能"
+        },
+        {
+          "key": "D",
+          "text": "简化数据库设计"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 应对大数据的挑战）",
+      "note": "",
+      "sources": [
+        "5-2"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-3",
+      "chapter": 5,
+      "number": 3,
+      "type": "单选题",
+      "prompt": "在NoSQL数据库中，CAP定理指的是以下哪三个特性?",
+      "options": [
+        {
+          "key": "A",
+          "text": "安全性、一致性、分区容忍性"
+        },
+        {
+          "key": "B",
+          "text": "一致性、可用性、分区容忍性"
+        },
+        {
+          "key": "C",
+          "text": "一致性、性能、安全性"
+        },
+        {
+          "key": "D",
+          "text": "可用性、性能、伸缩性"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 一致性、可用性、分区容忍性）",
+      "note": "",
+      "sources": [
+        "5-3"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-4",
+      "chapter": 5,
+      "number": 4,
+      "type": "单选题",
+      "prompt": "在NoSQL数据库中，以下哪个不是BASE理论中的“基本可用”所指的含义?",
+      "options": [
+        {
+          "key": "A",
+          "text": "系统可以响应用户的请求"
+        },
+        {
+          "key": "B",
+          "text": "系统在任何时候都完全运行"
+        },
+        {
+          "key": "C",
+          "text": "系统可以处理部分失败"
+        },
+        {
+          "key": "D",
+          "text": "系统在出现故障时可以部分运行"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 系统在任何时候都完全运行）",
+      "note": "",
+      "sources": [
+        "5-4"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-5",
+      "chapter": 5,
+      "number": 5,
+      "type": "单选题",
+      "prompt": "在NoSQL数据库中，哪个概念与“最终一致性”相对立?",
+      "options": [
+        {
+          "key": "A",
+          "text": "强一致性"
+        },
+        {
+          "key": "B",
+          "text": "弱一致性"
+        },
+        {
+          "key": "C",
+          "text": "软一致性"
+        },
+        {
+          "key": "D",
+          "text": "无一致性"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（本课程对比口径）",
+      "note": "这里比较强一致性和最终一致性；更严格地说它们是不同强度的一致性保证，不能理解为最终一致性必然永远不一致。",
+      "sources": [
+        "5-5"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-6",
+      "chapter": 5,
+      "number": 6,
+      "type": "单选题",
+      "prompt": "在NoSQL数据库中，以下哪个特性允许系统在网络分区发生时继续运行?",
+      "options": [
+        {
+          "key": "A",
+          "text": "可用性"
+        },
+        {
+          "key": "B",
+          "text": "分区容忍性"
+        },
+        {
+          "key": "C",
+          "text": "安全性"
+        },
+        {
+          "key": "D",
+          "text": "一致性"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 分区容忍性）",
+      "note": "",
+      "sources": [
+        "5-6"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-7",
+      "chapter": 5,
+      "number": 7,
+      "type": "单选题",
+      "prompt": "下列哪个数据库是列族存储的NoSQL数据库?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Redis"
+        },
+        {
+          "key": "B",
+          "text": "MongoDB"
+        },
+        {
+          "key": "C",
+          "text": "HBase"
+        },
+        {
+          "key": "D",
+          "text": "Neo4J"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. HBase）",
+      "note": "",
+      "sources": [
+        "5-7"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-8",
+      "chapter": 5,
+      "number": 8,
+      "type": "单选题",
+      "prompt": "NoSQL数据库的分布式架构主要解决了什么问题?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据安全"
+        },
+        {
+          "key": "B",
+          "text": "数据备份"
+        },
+        {
+          "key": "C",
+          "text": "数据处理速度"
+        },
+        {
+          "key": "D",
+          "text": "数据存储容量"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（给定选项中的主要目标）",
+      "note": "分布式架构也可提升吞吐量和可用性，D 不是它唯一解决的问题。",
+      "sources": [
+        "5-8"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-9",
+      "chapter": 5,
+      "number": 9,
+      "type": "单选题",
+      "prompt": "NoSQL数据库的四大类型包括:",
+      "options": [
+        {
+          "key": "A",
+          "text": "文档型、键值对、关系型、图数据库"
+        },
+        {
+          "key": "B",
+          "text": "关系型、键值对、列族、文档型"
+        },
+        {
+          "key": "C",
+          "text": "文档型、关系型、列族、图数据库"
+        },
+        {
+          "key": "D",
+          "text": "文档型、键值对、列族、图数据库"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 文档型、键值对、列族、图数据库）",
+      "note": "",
+      "sources": [
+        "5-9"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-10",
+      "chapter": 5,
+      "number": 10,
+      "type": "单选题",
+      "prompt": "在NoSQL数据库中，以下哪个概念与数据的分布式存储和处理有关?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据压缩"
+        },
+        {
+          "key": "B",
+          "text": "数据规范化"
+        },
+        {
+          "key": "C",
+          "text": "数据分片"
+        },
+        {
+          "key": "D",
+          "text": "数据去规范化"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 数据分片）",
+      "note": "",
+      "sources": [
+        "5-10"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-11",
+      "chapter": 5,
+      "number": 11,
+      "type": "单选题",
+      "prompt": "下列哪个数据库是文档型的NoSQL数据库?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neo4j"
+        },
+        {
+          "key": "B",
+          "text": "Cassandra"
+        },
+        {
+          "key": "C",
+          "text": "MongoDB"
+        },
+        {
+          "key": "D",
+          "text": "Redis"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. MongoDB）",
+      "note": "",
+      "sources": [
+        "5-11"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-12",
+      "chapter": 5,
+      "number": 12,
+      "type": "单选题",
+      "prompt": "下列哪个数据库是键值对存储的NoSQL数据库?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Redis"
+        },
+        {
+          "key": "B",
+          "text": "Cassandra"
+        },
+        {
+          "key": "C",
+          "text": "MongoDB"
+        },
+        {
+          "key": "D",
+          "text": "Neo4j"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. Redis）",
+      "note": "",
+      "sources": [
+        "5-12"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-13",
+      "chapter": 5,
+      "number": 13,
+      "type": "单选题",
+      "prompt": "NoSQL数据库的全称是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No Structured Query Language"
+        },
+        {
+          "key": "B",
+          "text": "None of the above"
+        },
+        {
+          "key": "C",
+          "text": "Not Only SQL"
+        },
+        {
+          "key": "D",
+          "text": "No SQL"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. Not Only SQL）",
+      "note": "",
+      "sources": [
+        "5-13"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-14",
+      "chapter": 5,
+      "number": 14,
+      "type": "单选题",
+      "prompt": "在NoSQL数据库中，以下哪个操作通常用于提高数据查询的性能?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据索引"
+        },
+        {
+          "key": "B",
+          "text": "数据备份"
+        },
+        {
+          "key": "C",
+          "text": "数据压缩"
+        },
+        {
+          "key": "D",
+          "text": "数据加密"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 数据索引）",
+      "note": "",
+      "sources": [
+        "5-14"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-15",
+      "chapter": 5,
+      "number": 15,
+      "type": "单选题",
+      "prompt": "最终一致性理论在NoSQL数据库中意味着什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据在写入时必须保持一致性"
+        },
+        {
+          "key": "B",
+          "text": "数据始终是一致的"
+        },
+        {
+          "key": "C",
+          "text": "数据在任何时间点都是不一致的"
+        },
+        {
+          "key": "D",
+          "text": "数据在一段时间后最终达到一致状态"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 数据在一段时间后最终达到一致状态）",
+      "note": "",
+      "sources": [
+        "5-15"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-16",
+      "chapter": 5,
+      "number": 16,
+      "type": "单选题",
+      "prompt": "在列族存储的NoSQL数据库中，数据通常如何组织?",
+      "options": [
+        {
+          "key": "A",
+          "text": "通过文档模型"
+        },
+        {
+          "key": "B",
+          "text": "通过列族和列"
+        },
+        {
+          "key": "C",
+          "text": "通过键和对应的值"
+        },
+        {
+          "key": "D",
+          "text": "通过图结构"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 通过列族和列）",
+      "note": "",
+      "sources": [
+        "5-16"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-17",
+      "chapter": 5,
+      "number": 17,
+      "type": "单选题",
+      "prompt": "在NoSQL数据库的键值对存储模型中，数据通常如何组织?",
+      "options": [
+        {
+          "key": "A",
+          "text": "通过键和对应的值"
+        },
+        {
+          "key": "B",
+          "text": "通过关系模型"
+        },
+        {
+          "key": "C",
+          "text": "通过文档模型"
+        },
+        {
+          "key": "D",
+          "text": "通过列族"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 通过键和对应的值）",
+      "note": "",
+      "sources": [
+        "5-17"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-18",
+      "chapter": 5,
+      "number": 18,
+      "type": "单选题",
+      "prompt": "在NoSQL数据库中，以下哪个特性不是衡量数据库性能的标准?",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据安全性"
+        },
+        {
+          "key": "B",
+          "text": "读写速度"
+        },
+        {
+          "key": "C",
+          "text": "数据一致性"
+        },
+        {
+          "key": "D",
+          "text": "系统可扩展性"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A 最合理；题干定义不充分",
+      "note": "若“性能”指读写速度、吞吐与扩展能力，安全性不是直接性能指标；一致性属于语义保证，也可影响性能。原卷 A 得0分，但未给出可靠标准答案，不能反推 C 必然正确。",
+      "sources": [
+        "5-18"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-19",
+      "chapter": 5,
+      "number": 19,
+      "type": "单选题",
+      "prompt": "在NoSQL数据库中，哪个特性允许系统在节点故障时继续运行?",
+      "options": [
+        {
+          "key": "A",
+          "text": "安全性"
+        },
+        {
+          "key": "B",
+          "text": "一致性"
+        },
+        {
+          "key": "C",
+          "text": "可用性"
+        },
+        {
+          "key": "D",
+          "text": "分区容忍性"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 可用性）",
+      "note": "",
+      "sources": [
+        "5-19"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-20",
+      "chapter": 5,
+      "number": 20,
+      "type": "单选题",
+      "prompt": "NoSQL数据库通常用于处理哪种类型的数据?",
+      "options": [
+        {
+          "key": "A",
+          "text": "仅结构化数据"
+        },
+        {
+          "key": "B",
+          "text": "仅半结构化数据"
+        },
+        {
+          "key": "C",
+          "text": "仅非结构化数据"
+        },
+        {
+          "key": "D",
+          "text": "结构化和非结构化数据"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 结构化和非结构化数据）",
+      "note": "",
+      "sources": [
+        "5-20"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-21",
+      "chapter": 5,
+      "number": 21,
+      "type": "判断题",
+      "prompt": "列族数据库的列族是数据存储的基本单元，每个列族可以包含多个列。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "5-21"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "5-22",
+      "chapter": 5,
+      "number": 22,
+      "type": "判断题",
+      "prompt": "数据复制是实现NoSQL数据库高可用性的关键操作，它允许在多个节点上存储相同的数据副本。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "5-22"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-23",
+      "chapter": 5,
+      "number": 23,
+      "type": "判断题",
+      "prompt": "文档型数据库允许嵌套文档，这使得它能够存储复杂的数据结构。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "5-23"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "5-24",
+      "chapter": 5,
+      "number": 24,
+      "type": "判断题",
+      "prompt": "在NoSQL数据库中，键值对存储模型最适合处理复杂的关系数据。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "错",
+      "note": "",
+      "sources": [
+        "5-24"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-25",
+      "chapter": 5,
+      "number": 25,
+      "type": "判断题",
+      "prompt": "最终一致性理论表明，分布式系统中的数据在任何时间点都是一致的。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "错",
+      "note": "",
+      "sources": [
+        "5-25"
+      ],
+      "tags": [
+        "难点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-26",
+      "chapter": 5,
+      "number": 26,
+      "type": "判断题",
+      "prompt": "NoSQL数据库是为处理大数据而设计的非关系型数据库。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "5-26"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-27",
+      "chapter": 5,
+      "number": 27,
+      "type": "判断题",
+      "prompt": "图数据库通过节点和边来表示数据，非常适合处理实体之间的关系。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "5-27"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "5-28",
+      "chapter": 5,
+      "number": 28,
+      "type": "判断题",
+      "prompt": "在CAP定理中，一个分布式系统可以同时提供一致性、可用性和分区容忍性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "错",
+      "note": "CAP 的限制针对发生网络分区时，不能同时保证线性一致性和每个非故障节点对请求的可用性。",
+      "sources": [
+        "5-28"
+      ],
+      "tags": [
+        "难点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "5-29",
+      "chapter": 5,
+      "number": 29,
+      "type": "判断题",
+      "prompt": "图数据库如Neo4j主要用于存储和查询具有复杂关系的数据。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "5-29"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "5-30",
+      "chapter": 5,
+      "number": 30,
+      "type": "判断题",
+      "prompt": "在键值对存储模型中，数据通过键和对应的值进行组织，非常适合快速查找。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "5-30"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "6-1",
+      "chapter": 6,
+      "number": 1,
+      "type": "单选题",
+      "prompt": "在Hive中，分区表的分区字段在HDFS上的存储形式是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "作为索引文件存储"
+        },
+        {
+          "key": "B",
+          "text": "作为目录结构的一部分"
+        },
+        {
+          "key": "C",
+          "text": "作为表属性存储在元数据中"
+        },
+        {
+          "key": "D",
+          "text": "作为文件内容的一部分"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 作为目录结构的一部分）",
+      "note": "",
+      "sources": [
+        "6-1"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-2",
+      "chapter": 6,
+      "number": 2,
+      "type": "单选题",
+      "prompt": "Hive中负责存储元数据（如表结构、分区信息等）的组件是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Metastore"
+        },
+        {
+          "key": "B",
+          "text": "Executor"
+        },
+        {
+          "key": "C",
+          "text": "HDFS"
+        },
+        {
+          "key": "D",
+          "text": "Driver"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. Metastore）",
+      "note": "",
+      "sources": [
+        "6-2"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-3",
+      "chapter": 6,
+      "number": 3,
+      "type": "单选题",
+      "prompt": "关于Hive内部表和外部表，以下说法正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "内部表数据必须存储在HDFS上"
+        },
+        {
+          "key": "B",
+          "text": "删除外部表时，数据会被保留"
+        },
+        {
+          "key": "C",
+          "text": "删除内部表时，数据会被保留"
+        },
+        {
+          "key": "D",
+          "text": "外部表不能使用分区"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（常规默认行为）",
+      "note": "外部表通常删除元数据而保留数据；带有自动清理等特定表属性时可能例外，不能当作所有配置下的绝对规则。",
+      "sources": [
+        "6-3"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-4",
+      "chapter": 6,
+      "number": 4,
+      "type": "单选题",
+      "prompt": "Hive中，使用LOAD DATA加载数据时，如果指定LOCAL，则数据来源是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "HDFS"
+        },
+        {
+          "key": "B",
+          "text": "远程数据库"
+        },
+        {
+          "key": "C",
+          "text": "其他Hive表"
+        },
+        {
+          "key": "D",
+          "text": "本地文件系统"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 本地文件系统）",
+      "note": "",
+      "sources": [
+        "6-4"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-5",
+      "chapter": 6,
+      "number": 5,
+      "type": "单选题",
+      "prompt": "关于Hive视图，以下说法正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "视图可以存储数据"
+        },
+        {
+          "key": "B",
+          "text": "视图不能基于分区表创建"
+        },
+        {
+          "key": "C",
+          "text": "视图是逻辑概念，不存储数据"
+        },
+        {
+          "key": "D",
+          "text": "视图是物理存储的"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（普通视图）",
+      "note": "这里指普通逻辑视图，不包括物化视图。",
+      "sources": [
+        "6-5"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-6",
+      "chapter": 6,
+      "number": 6,
+      "type": "单选题",
+      "prompt": "在HiveQL中，以下哪个子句用于过滤分组后的结果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "HAVING"
+        },
+        {
+          "key": "B",
+          "text": "ORDER BY"
+        },
+        {
+          "key": "C",
+          "text": "WHERE"
+        },
+        {
+          "key": "D",
+          "text": "GROUP BY"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. HAVING）",
+      "note": "",
+      "sources": [
+        "6-6"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-7",
+      "chapter": 6,
+      "number": 7,
+      "type": "单选题",
+      "prompt": "在Hive中创建外部表时，必须使用的关键字是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "EXTERNAL_TABLE"
+        },
+        {
+          "key": "B",
+          "text": "INTERNAL"
+        },
+        {
+          "key": "C",
+          "text": "EXTERNAL"
+        },
+        {
+          "key": "D",
+          "text": "OUTER"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. EXTERNAL）",
+      "note": "",
+      "sources": [
+        "6-7"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-8",
+      "chapter": 6,
+      "number": 8,
+      "type": "单选题",
+      "prompt": "在Hive中，以下哪个子句能保证查询结果的全局有序？",
+      "options": [
+        {
+          "key": "A",
+          "text": "CLUSTER BY"
+        },
+        {
+          "key": "B",
+          "text": "SORT BY"
+        },
+        {
+          "key": "C",
+          "text": "ORDER BY"
+        },
+        {
+          "key": "D",
+          "text": "DISTRIBUTE BY"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. ORDER BY）",
+      "note": "",
+      "sources": [
+        "6-8"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-9",
+      "chapter": 6,
+      "number": 9,
+      "type": "单选题",
+      "prompt": "以下哪个数据类型属于Hive的复杂数据类型？",
+      "options": [
+        {
+          "key": "A",
+          "text": "ARRAY"
+        },
+        {
+          "key": "B",
+          "text": "STRING"
+        },
+        {
+          "key": "C",
+          "text": "BOOLEAN"
+        },
+        {
+          "key": "D",
+          "text": "INT"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. ARRAY）",
+      "note": "",
+      "sources": [
+        "6-9"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-10",
+      "chapter": 6,
+      "number": 10,
+      "type": "单选题",
+      "prompt": "Hive默认的执行引擎是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tez"
+        },
+        {
+          "key": "B",
+          "text": "MapReduce"
+        },
+        {
+          "key": "C",
+          "text": "Flink"
+        },
+        {
+          "key": "D",
+          "text": "Spark"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（本课程／传统默认口径）",
+      "note": "实际执行引擎与 Hive 版本、发行版和 hive.execution.engine 配置有关；未指定环境时不能把 MapReduce 当作所有版本的固定默认值。",
+      "sources": [
+        "6-10"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-11",
+      "chapter": 6,
+      "number": 11,
+      "type": "单选题",
+      "prompt": "在Hive中，哪个语句用于将查询结果覆盖写入表中？",
+      "options": [
+        {
+          "key": "A",
+          "text": "INSERT INTO"
+        },
+        {
+          "key": "B",
+          "text": "INSERT OVERWRITE"
+        },
+        {
+          "key": "C",
+          "text": "IMPORT"
+        },
+        {
+          "key": "D",
+          "text": "LOAD DATA"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. INSERT OVERWRITE）",
+      "note": "",
+      "sources": [
+        "6-11"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-12",
+      "chapter": 6,
+      "number": 12,
+      "type": "单选题",
+      "prompt": "Hive的元数据通常存储在哪种数据库中？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kafka"
+        },
+        {
+          "key": "B",
+          "text": "MySQL"
+        },
+        {
+          "key": "C",
+          "text": "ZooKeeper"
+        },
+        {
+          "key": "D",
+          "text": "HDFS"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. MySQL）",
+      "note": "MySQL 是常见的 Metastore 后端之一，并非唯一选择。",
+      "sources": [
+        "6-12"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-13",
+      "chapter": 6,
+      "number": 13,
+      "type": "单选题",
+      "prompt": "创建分桶表时，需要使用的关键字是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "PARTITIONED BY"
+        },
+        {
+          "key": "B",
+          "text": "CLUSTERED BY"
+        },
+        {
+          "key": "C",
+          "text": "SORTED BY"
+        },
+        {
+          "key": "D",
+          "text": "DISTRIBUTED BY"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. CLUSTERED BY）",
+      "note": "",
+      "sources": [
+        "6-13"
+      ],
+      "tags": [
+        "难点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-14",
+      "chapter": 6,
+      "number": 14,
+      "type": "单选题",
+      "prompt": "在Hive中，使用哪个命令可以查看表的详细元数据信息（包括分区、存储格式等）？",
+      "options": [
+        {
+          "key": "A",
+          "text": "EXPLAIN"
+        },
+        {
+          "key": "B",
+          "text": "DESCRIBE EXTENDED"
+        },
+        {
+          "key": "C",
+          "text": "SHOW TABLES"
+        },
+        {
+          "key": "D",
+          "text": "SELECT * FROM table"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. DESCRIBE EXTENDED）",
+      "note": "",
+      "sources": [
+        "6-14"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-15",
+      "chapter": 6,
+      "number": 15,
+      "type": "单选题",
+      "prompt": "在Hive中，创建外部表时使用LOCATION关键字的作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "指定表的存储位置"
+        },
+        {
+          "key": "B",
+          "text": "指定元数据存储位置"
+        },
+        {
+          "key": "C",
+          "text": "指定分区存储位置"
+        },
+        {
+          "key": "D",
+          "text": "指定数据格式"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 指定表的存储位置）",
+      "note": "",
+      "sources": [
+        "6-15"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-16",
+      "chapter": 6,
+      "number": 16,
+      "type": "单选题",
+      "prompt": "Hive中，以下哪个命令可以查看表的分区信息？",
+      "options": [
+        {
+          "key": "A",
+          "text": "DESCRIBE EXTENDED t"
+        },
+        {
+          "key": "B",
+          "text": "DESC t"
+        },
+        {
+          "key": "C",
+          "text": "SHOW TABLES"
+        },
+        {
+          "key": "D",
+          "text": "SHOW PARTITIONS t"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. SHOW PARTITIONS t）",
+      "note": "",
+      "sources": [
+        "6-16"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-17",
+      "chapter": 6,
+      "number": 17,
+      "type": "单选题",
+      "prompt": "以下关于Hive数据仓库的描述，错误的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hive数据存储在HDFS上"
+        },
+        {
+          "key": "B",
+          "text": "Hive是基于Hadoop的数据仓库工具"
+        },
+        {
+          "key": "C",
+          "text": "Hive提供SQL-like查询语言HiveQL"
+        },
+        {
+          "key": "D",
+          "text": "Hive数据仓库支持实时低延迟查询"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（课程中的批处理定位）",
+      "note": "选 D 用于理解本课程对 Hive 的典型定位；查询延迟也会受执行引擎和部署方式影响，不宜理解为所有 Hive 环境绝不可能低延迟。",
+      "sources": [
+        "6-17"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-18",
+      "chapter": 6,
+      "number": 18,
+      "type": "单选题",
+      "prompt": "Hive中，以下哪个语句可以正确添加分区？",
+      "options": [
+        {
+          "key": "A",
+          "text": "ALTER TABLE t ADD PARTITION (dt='2023-01-01') LOCATION '/path'"
+        },
+        {
+          "key": "B",
+          "text": "ALTER TABLE t ADD IF NOT EXISTS PARTITION (dt='2023-01-01')"
+        },
+        {
+          "key": "C",
+          "text": "ALTER TABLE t ADD PARTITION (dt='2023-01-01')"
+        },
+        {
+          "key": "D",
+          "text": "以上都是"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 以上都是）",
+      "note": "",
+      "sources": [
+        "6-18"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-19",
+      "chapter": 6,
+      "number": 19,
+      "type": "单选题",
+      "prompt": "Hive中，关于数据导入，以下说法正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "LOAD DATA LOCAL INPATH 会将数据移动到Hive仓库目录"
+        },
+        {
+          "key": "B",
+          "text": "LOAD DATA INPATH 会将数据移动到Hive仓库目录"
+        },
+        {
+          "key": "C",
+          "text": "LOAD DATA INPATH 会将数据复制到Hive仓库目录"
+        },
+        {
+          "key": "D",
+          "text": "LOAD DATA LOCAL INPATH 会将数据复制到Hive仓库目录"
+        }
+      ],
+      "mode": "multiple",
+      "correct": [
+        "B",
+        "D"
+      ],
+      "answer": "B、D（常规 LOAD DATA 语义）",
+      "note": "不带 LOCAL 时移动源文件，带 LOCAL 时复制本地文件，因此此单选题存在多解。目的地准确地说是表或分区的数据位置。Hive 3.0起某些 LOAD 操作可改写为 INSERT AS SELECT。平台只接受 B。[S4]",
+      "sources": [
+        "6-19"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "6-20",
+      "chapter": 6,
+      "number": 20,
+      "type": "单选题",
+      "prompt": "在Hive中，关于内部表（管理表）和外部表的区别，以下说法正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "内部表删除时删除数据和元数据，外部表删除时只删除元数据"
+        },
+        {
+          "key": "B",
+          "text": "内部表和外部表删除时都只删除元数据"
+        },
+        {
+          "key": "C",
+          "text": "内部表删除时只删除元数据，外部表删除时删除数据和元数据"
+        },
+        {
+          "key": "D",
+          "text": "内部表和外部表删除时都删除数据和元数据"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（常规默认行为）",
+      "note": "管理表与外部表按常规删除行为比较；清理属性、表格式或发行版设置可能改变外部表的数据清理行为。",
+      "sources": [
+        "6-20"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "7-2",
+      "chapter": 7,
+      "number": 2,
+      "type": "单选题",
+      "prompt": "大数据的特征“价值”是指：",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据的商业价值"
+        },
+        {
+          "key": "B",
+          "text": "数据的经济价值"
+        },
+        {
+          "key": "C",
+          "text": "数据的统计价值"
+        },
+        {
+          "key": "D",
+          "text": "从大量数据中提取有用信息的能力"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 从大量数据中提取有用信息的能力）",
+      "note": "",
+      "sources": [
+        "7-2"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "7-4",
+      "chapter": 7,
+      "number": 4,
+      "type": "单选题",
+      "prompt": "大数据在医疗领域的应用不包括：",
+      "options": [
+        {
+          "key": "A",
+          "text": "疾病预测"
+        },
+        {
+          "key": "B",
+          "text": "药物研发"
+        },
+        {
+          "key": "C",
+          "text": "患者行为分析"
+        },
+        {
+          "key": "D",
+          "text": "交通流量监控"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 交通流量监控）",
+      "note": "",
+      "sources": [
+        "7-4"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "7-8",
+      "chapter": 7,
+      "number": 8,
+      "type": "单选题",
+      "prompt": "下列单位不是数据单位的是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "TB"
+        },
+        {
+          "key": "B",
+          "text": "bit"
+        },
+        {
+          "key": "C",
+          "text": "NB"
+        },
+        {
+          "key": "D",
+          "text": "GB"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. NB）",
+      "note": "",
+      "sources": [
+        "7-8"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "7-9",
+      "chapter": 7,
+      "number": 9,
+      "type": "单选题",
+      "prompt": "大数据的特征“速度快”指的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据收集速度快"
+        },
+        {
+          "key": "B",
+          "text": "数据分析结果反馈快"
+        },
+        {
+          "key": "C",
+          "text": "数据处理速度快"
+        },
+        {
+          "key": "D",
+          "text": "数据传输速度快"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（本题最佳选项）",
+      "note": "Velocity 也涉及数据产生、流入和响应的速度，不能只理解成采集快；本题按课程强调的处理速度选 C。",
+      "sources": [
+        "7-9"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "7-10",
+      "chapter": 7,
+      "number": 10,
+      "type": "单选题",
+      "prompt": "大数据在零售业的应用不包括：",
+      "options": [
+        {
+          "key": "A",
+          "text": "库存管理"
+        },
+        {
+          "key": "B",
+          "text": "客户细分"
+        },
+        {
+          "key": "C",
+          "text": "气候变化分析"
+        },
+        {
+          "key": "D",
+          "text": "价格优化"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 气候变化分析）",
+      "note": "",
+      "sources": [
+        "7-10"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "7-13",
+      "chapter": 7,
+      "number": 13,
+      "type": "单选题",
+      "prompt": "大数据在交通管理中的应用不包括：",
+      "options": [
+        {
+          "key": "A",
+          "text": "交通流量监控"
+        },
+        {
+          "key": "B",
+          "text": "事故预测和预防"
+        },
+        {
+          "key": "C",
+          "text": "空气质量监测"
+        },
+        {
+          "key": "D",
+          "text": "智能信号控制"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 空气质量监测）",
+      "note": "",
+      "sources": [
+        "7-13"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "7-15",
+      "chapter": 7,
+      "number": 15,
+      "type": "单选题",
+      "prompt": "在大数据环境下，以下哪项不是数据治理的关键组成部分？",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据隐私"
+        },
+        {
+          "key": "B",
+          "text": "数据安全"
+        },
+        {
+          "key": "C",
+          "text": "数据质量"
+        },
+        {
+          "key": "D",
+          "text": "数据速度"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 数据速度）",
+      "note": "",
+      "sources": [
+        "7-15"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "7-16",
+      "chapter": 7,
+      "number": 16,
+      "type": "单选题",
+      "prompt": "大数据的特征“体量大”指的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据集的规模大"
+        },
+        {
+          "key": "B",
+          "text": "数据处理能力大"
+        },
+        {
+          "key": "C",
+          "text": "数据分析工具的规模大"
+        },
+        {
+          "key": "D",
+          "text": "数据存储空间大"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 数据集的规模大）",
+      "note": "",
+      "sources": [
+        "7-16"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "7-17",
+      "chapter": 7,
+      "number": 17,
+      "type": "单选题",
+      "prompt": "大数据在金融领域的应用不包括：",
+      "options": [
+        {
+          "key": "A",
+          "text": "欺诈检测"
+        },
+        {
+          "key": "B",
+          "text": "艺术作品鉴定"
+        },
+        {
+          "key": "C",
+          "text": "信用评分"
+        },
+        {
+          "key": "D",
+          "text": "市场趋势分析"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. 艺术作品鉴定）",
+      "note": "",
+      "sources": [
+        "7-17"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "7-22",
+      "chapter": 7,
+      "number": 22,
+      "type": "单选题",
+      "prompt": "与大数据密切相关的技术是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "博弈论"
+        },
+        {
+          "key": "B",
+          "text": "wifi"
+        },
+        {
+          "key": "C",
+          "text": "蓝牙"
+        },
+        {
+          "key": "D",
+          "text": "云计算"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 云计算）",
+      "note": "",
+      "sources": [
+        "7-22"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "7-23",
+      "chapter": 7,
+      "number": 23,
+      "type": "单选题",
+      "prompt": "大数据对企业运营的影响不包括：",
+      "options": [
+        {
+          "key": "A",
+          "text": "减少运营风险"
+        },
+        {
+          "key": "B",
+          "text": "降低运营成本"
+        },
+        {
+          "key": "C",
+          "text": "增加运营复杂性"
+        },
+        {
+          "key": "D",
+          "text": "提高运营效率"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 增加运营复杂性）",
+      "note": "",
+      "sources": [
+        "7-23"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "8-1",
+      "chapter": 8,
+      "number": 1,
+      "type": "单选题",
+      "prompt": "Hadoop集群中，哪个组件负责处理客户端的文件系统操作请求?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ResourceManager"
+        },
+        {
+          "key": "B",
+          "text": "Namenode"
+        },
+        {
+          "key": "C",
+          "text": "NodeManager"
+        },
+        {
+          "key": "D",
+          "text": "Datanode"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. Namenode）",
+      "note": "",
+      "sources": [
+        "8-1"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "8-12",
+      "chapter": 8,
+      "number": 12,
+      "type": "单选题",
+      "prompt": "哪个不是Hadoop生态系统中的数据处理框架?",
+      "options": [
+        {
+          "key": "A",
+          "text": "MapReduce"
+        },
+        {
+          "key": "B",
+          "text": "Flink"
+        },
+        {
+          "key": "C",
+          "text": "Spark"
+        },
+        {
+          "key": "D",
+          "text": "Kafka"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（课程中的组件定位）",
+      "note": "Kafka 主要定位为事件流平台／消息系统；其生态也包含 Kafka Streams，题目分类是简化的。",
+      "sources": [
+        "8-12"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "8-13",
+      "chapter": 8,
+      "number": 13,
+      "type": "单选题",
+      "prompt": "关于Hadoop运行模式的说法错误的是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "互联模式"
+        },
+        {
+          "key": "B",
+          "text": "分布式模式"
+        },
+        {
+          "key": "C",
+          "text": "伪分布式模式"
+        },
+        {
+          "key": "D",
+          "text": "单机(本地)模式"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 互联模式）",
+      "note": "",
+      "sources": [
+        "8-13"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "8-16",
+      "chapter": 8,
+      "number": 16,
+      "type": "单选题",
+      "prompt": "MapReduce编程模型的主要思想是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "集中式数据存储"
+        },
+        {
+          "key": "B",
+          "text": "实时数据处理"
+        },
+        {
+          "key": "C",
+          "text": "数据库事务管理"
+        },
+        {
+          "key": "D",
+          "text": "并行处理数据"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "D"
+      ],
+      "answer": "D（D. 并行处理数据）",
+      "note": "",
+      "sources": [
+        "8-16"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "8-19",
+      "chapter": 8,
+      "number": 19,
+      "type": "单选题",
+      "prompt": "Hadoop的YARN(Yet Another Resource Negotiator)主要负责什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "实时数据处理"
+        },
+        {
+          "key": "B",
+          "text": "数据库管理"
+        },
+        {
+          "key": "C",
+          "text": "资源管理和作业调度"
+        },
+        {
+          "key": "D",
+          "text": "文件系统管理"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. 资源管理和作业调度）",
+      "note": "",
+      "sources": [
+        "8-19"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "8-24",
+      "chapter": 8,
+      "number": 24,
+      "type": "单选题",
+      "prompt": "在Hadoop中，以下哪个组件主要用于数据仓库和SQL查询?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Storm"
+        },
+        {
+          "key": "B",
+          "text": "Pig"
+        },
+        {
+          "key": "C",
+          "text": "Hive"
+        },
+        {
+          "key": "D",
+          "text": "HBase"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "C"
+      ],
+      "answer": "C（C. Hive）",
+      "note": "",
+      "sources": [
+        "8-24"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "9-1",
+      "chapter": 9,
+      "number": 1,
+      "type": "单选题",
+      "prompt": "HDFS的高可用性是通过什么机制实现的( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "多副本机制"
+        },
+        {
+          "key": "B",
+          "text": "NameNode的热备份"
+        },
+        {
+          "key": "C",
+          "text": "单NameNode"
+        },
+        {
+          "key": "D",
+          "text": "心跳检测"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. NameNode的热备份）",
+      "note": "",
+      "sources": [
+        "9-1"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "9-4",
+      "chapter": 9,
+      "number": 4,
+      "type": "单选题",
+      "prompt": "HDFS中的心跳检测机制是为了( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "监控数据节点的健康状态"
+        },
+        {
+          "key": "B",
+          "text": "监控NameNode的健康状态"
+        },
+        {
+          "key": "C",
+          "text": "监控网络的健康状态"
+        },
+        {
+          "key": "D",
+          "text": "监控文件系统的命名空间变化"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 监控数据节点的健康状态）",
+      "note": "",
+      "sources": [
+        "9-4"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "9-5",
+      "chapter": 9,
+      "number": 5,
+      "type": "单选题",
+      "prompt": "在HDFS中，以下哪个命令用于修改文件的复本数?",
+      "options": [
+        {
+          "key": "A",
+          "text": "-getrep"
+        },
+        {
+          "key": "B",
+          "text": "-setrep"
+        },
+        {
+          "key": "C",
+          "text": "-delrep"
+        },
+        {
+          "key": "D",
+          "text": "-listrep"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. -setrep）",
+      "note": "",
+      "sources": [
+        "9-5"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "9-6",
+      "chapter": 9,
+      "number": 6,
+      "type": "单选题",
+      "prompt": "HDFS的设计理念是为了( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "高吞吐量的大数据处理"
+        },
+        {
+          "key": "B",
+          "text": "低延迟数据访问"
+        },
+        {
+          "key": "C",
+          "text": "事务性数据处理"
+        },
+        {
+          "key": "D",
+          "text": "实时数据处理"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 高吞吐量的大数据处理）",
+      "note": "",
+      "sources": [
+        "9-6"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "9-14",
+      "chapter": 9,
+      "number": 14,
+      "type": "单选题",
+      "prompt": "在HDFS中，以下哪个命令用于查看文件或目录的信息( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "-cat"
+        },
+        {
+          "key": "B",
+          "text": "-ls"
+        },
+        {
+          "key": "C",
+          "text": "-tail"
+        },
+        {
+          "key": "D",
+          "text": "-mkdir"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "B（B. -ls）",
+      "note": "",
+      "sources": [
+        "9-14"
+      ],
+      "tags": [
+        "重点"
+      ],
+      "knowledgeWeight": 2,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "9-19",
+      "chapter": 9,
+      "number": 19,
+      "type": "单选题",
+      "prompt": "HDFS的高可用性配置中，备用NameNode的作用是什么?",
+      "options": [
+        {
+          "key": "A",
+          "text": "作为热备份"
+        },
+        {
+          "key": "B",
+          "text": "存储数据"
+        },
+        {
+          "key": "C",
+          "text": "执行计算"
+        },
+        {
+          "key": "D",
+          "text": "管理任务调度"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "A（A. 作为热备份）",
+      "note": "",
+      "sources": [
+        "9-19"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "10-17",
+      "chapter": 10,
+      "number": 17,
+      "type": "单选题",
+      "prompt": "关于HBase来源的说法错误的是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chubby"
+        },
+        {
+          "key": "B",
+          "text": "BigTable"
+        },
+        {
+          "key": "C",
+          "text": "The Google File System"
+        },
+        {
+          "key": "D",
+          "text": "MapReduce"
+        }
+      ],
+      "mode": "review",
+      "correct": [],
+      "answer": "题干有歧义，不能认定 C 唯一正确",
+      "note": "HBase 直接受 Bigtable 启发；GFS、Chubby、MapReduce 与 Google 的相关技术体系有关，但未定义“来源”是直接模型还是广义技术渊源。题面单凭四个名称无法唯一排除一个。平台答案为 C，其原解析又否定 A 是直接来源，存在矛盾。[S2]",
+      "sources": [
+        "10-17"
+      ],
+      "tags": [],
+      "knowledgeWeight": 1,
+      "topicReason": ""
+    },
+    {
+      "id": "10-21",
+      "chapter": 10,
+      "number": 21,
+      "type": "判断题",
+      "prompt": "HBase的Compaction机制是用来优化查询性能的。( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "10-21"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "10-23",
+      "chapter": 10,
+      "number": 23,
+      "type": "判断题",
+      "prompt": "HBase的Split操作将一个大的Region分割成两个较小的Region。( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "10-23"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "10-26",
+      "chapter": 10,
+      "number": 26,
+      "type": "判断题",
+      "prompt": "HBase的HLog是用于存储所有对数据的修改操作的日志文件。( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "10-26"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "10-27",
+      "chapter": 10,
+      "number": 27,
+      "type": "判断题",
+      "prompt": "HBase支持ACID事务。( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "错（若指通用跨行 ACID 事务）；题干未限定范围",
+      "note": "HBase 提供行级原子性、一致性、隔离性及持久性保证，不能笼统说“完全没有 ACID”；原生不提供关系数据库式通用多行事务。平台按“错”计分。[S3]",
+      "sources": [
+        "10-27"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "10-32",
+      "chapter": 10,
+      "number": 32,
+      "type": "判断题",
+      "prompt": "HBase的get操作可以用来查询表中特定行的所有数据。( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "10-32"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "10-33",
+      "chapter": 10,
+      "number": 33,
+      "type": "判断题",
+      "prompt": "HBase是一个开源的、面向列的分布式数据库。( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "A"
+      ],
+      "answer": "对",
+      "note": "",
+      "sources": [
+        "10-33"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    },
+    {
+      "id": "10-37",
+      "chapter": 10,
+      "number": 37,
+      "type": "判断题",
+      "prompt": "HBase的Master服务器负责处理客户端的所有读写请求。( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "对"
+        },
+        {
+          "key": "B",
+          "text": "错"
+        }
+      ],
+      "mode": "single",
+      "correct": [
+        "B"
+      ],
+      "answer": "错",
+      "note": "",
+      "sources": [
+        "10-37"
+      ],
+      "tags": [
+        "难点",
+        "重点"
+      ],
+      "knowledgeWeight": 3,
+      "topicReason": "按核心概念、机制流程与易混淆边界整理，属于复习建议，不代表已知考试出题概率。"
+    }
+  ],
+  "aliases": {
+    "1-13": {
+      "id": "1-1",
+      "keys": {
+        "A": "C",
+        "B": "D"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "7-1": {
+      "id": "1-2",
+      "keys": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "7-3": {
+      "id": "1-14",
+      "keys": {
+        "A": "A",
+        "B": "D",
+        "C": "B",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "7-5": {
+      "id": "1-7",
+      "keys": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "7-6": {
+      "id": "1-8",
+      "keys": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "7-7": {
+      "id": "1-18",
+      "keys": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "7-11": {
+      "id": "1-9",
+      "keys": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "7-12": {
+      "id": "1-16",
+      "keys": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "7-14": {
+      "id": "1-1",
+      "keys": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "7-18": {
+      "id": "1-3",
+      "keys": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "7-19": {
+      "id": "1-12",
+      "keys": {
+        "A": "C",
+        "B": "A",
+        "C": "D",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "7-20": {
+      "id": "1-6",
+      "keys": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "7-21": {
+      "id": "1-17",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "7-24": {
+      "id": "1-10",
+      "keys": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "7-25": {
+      "id": "1-15",
+      "keys": {
+        "A": "B",
+        "B": "A",
+        "C": "D",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "8-2": {
+      "id": "2-13",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "8-3": {
+      "id": "2-7",
+      "keys": {
+        "A": "C",
+        "B": "B",
+        "C": "D",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "8-4": {
+      "id": "2-5",
+      "keys": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "8-5": {
+      "id": "2-11",
+      "keys": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "8-6": {
+      "id": "2-8",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "8-7": {
+      "id": "2-10",
+      "keys": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "8-8": {
+      "id": "2-19",
+      "keys": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "8-9": {
+      "id": "2-4",
+      "keys": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "oldCorrect": [],
+      "oldMode": "review"
+    },
+    "8-10": {
+      "id": "2-20",
+      "keys": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "8-11": {
+      "id": "2-14",
+      "keys": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "8-14": {
+      "id": "2-9",
+      "keys": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "8-15": {
+      "id": "2-1",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "8-17": {
+      "id": "2-15",
+      "keys": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "8-18": {
+      "id": "2-16",
+      "keys": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "8-20": {
+      "id": "2-6",
+      "keys": {
+        "A": "B",
+        "B": "A",
+        "C": "C",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "8-22": {
+      "id": "2-18",
+      "keys": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "8-23": {
+      "id": "2-17",
+      "keys": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "8-25": {
+      "id": "2-3",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "9-2": {
+      "id": "3-10",
+      "keys": {
+        "A": "C",
+        "B": "D",
+        "C": "A",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "9-3": {
+      "id": "3-18",
+      "keys": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "D"
+      },
+      "oldCorrect": [],
+      "oldMode": "review"
+    },
+    "9-7": {
+      "id": "3-7",
+      "keys": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "9-8": {
+      "id": "3-6",
+      "keys": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "9-9": {
+      "id": "3-8",
+      "keys": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "9-10": {
+      "id": "3-13",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "9-11": {
+      "id": "3-16",
+      "keys": {
+        "A": "B",
+        "B": "A",
+        "C": "C",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "9-12": {
+      "id": "3-11",
+      "keys": {
+        "A": "C",
+        "B": "A",
+        "C": "D",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "9-13": {
+      "id": "3-12",
+      "keys": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "9-15": {
+      "id": "3-20",
+      "keys": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "9-16": {
+      "id": "3-1",
+      "keys": {
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "9-17": {
+      "id": "3-15",
+      "keys": {
+        "A": "B",
+        "B": "A",
+        "C": "D",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "9-18": {
+      "id": "3-9",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "9-20": {
+      "id": "3-17",
+      "keys": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "9-21": {
+      "id": "3-19",
+      "keys": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "9-22": {
+      "id": "3-2",
+      "keys": {
+        "A": "A",
+        "B": "D",
+        "C": "B",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "9-23": {
+      "id": "3-14",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "9-24": {
+      "id": "3-1",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "9-25": {
+      "id": "3-3",
+      "keys": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "10-1": {
+      "id": "4-18",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-2": {
+      "id": "4-2",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "10-3": {
+      "id": "4-12",
+      "keys": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "10-4": {
+      "id": "4-6",
+      "keys": {
+        "A": "C",
+        "B": "B",
+        "C": "D",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "10-5": {
+      "id": "4-16",
+      "keys": {
+        "A": "B",
+        "B": "A",
+        "C": "D",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "10-6": {
+      "id": "4-15",
+      "keys": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "10-7": {
+      "id": "4-17",
+      "keys": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "10-8": {
+      "id": "4-14",
+      "keys": {
+        "A": "C",
+        "B": "D",
+        "C": "B",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "C",
+        "D"
+      ],
+      "oldMode": "either"
+    },
+    "10-9": {
+      "id": "4-3",
+      "keys": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "10-10": {
+      "id": "4-19",
+      "keys": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-11": {
+      "id": "4-11",
+      "keys": {
+        "A": "B",
+        "B": "A",
+        "C": "C",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "C"
+      ],
+      "oldMode": "single"
+    },
+    "10-12": {
+      "id": "4-10",
+      "keys": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-13": {
+      "id": "4-1",
+      "keys": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "10-14": {
+      "id": "4-20",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-15": {
+      "id": "4-13",
+      "keys": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "10-16": {
+      "id": "4-8",
+      "keys": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-19": {
+      "id": "4-5",
+      "keys": {
+        "A": "C",
+        "B": "D",
+        "C": "B",
+        "D": "A"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "10-20": {
+      "id": "4-4",
+      "keys": {
+        "A": "C",
+        "B": "A",
+        "C": "D",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-22": {
+      "id": "4-28",
+      "keys": {
+        "A": "A",
+        "B": "B"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "10-24": {
+      "id": "4-25",
+      "keys": {
+        "A": "A",
+        "B": "B"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "10-25": {
+      "id": "4-26",
+      "keys": {
+        "A": "A",
+        "B": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-28": {
+      "id": "4-30",
+      "keys": {
+        "A": "A",
+        "B": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-29": {
+      "id": "4-23",
+      "keys": {
+        "A": "A",
+        "B": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-30": {
+      "id": "4-21",
+      "keys": {
+        "A": "A",
+        "B": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-31": {
+      "id": "4-22",
+      "keys": {
+        "A": "A",
+        "B": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-34": {
+      "id": "4-24",
+      "keys": {
+        "A": "A",
+        "B": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-35": {
+      "id": "4-27",
+      "keys": {
+        "A": "A",
+        "B": "B"
+      },
+      "oldCorrect": [
+        "A"
+      ],
+      "oldMode": "single"
+    },
+    "10-36": {
+      "id": "4-29",
+      "keys": {
+        "A": "A",
+        "B": "B"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "3-4": {
+      "id": "3-1",
+      "keys": {
+        "A": "D",
+        "B": "C",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "8-21": {
+      "id": "3-1",
+      "keys": {
+        "B": "C"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    },
+    "4-9": {
+      "id": "4-4",
+      "keys": {
+        "A": "A",
+        "C": "D",
+        "D": "C"
+      },
+      "oldCorrect": [
+        "D"
+      ],
+      "oldMode": "single"
+    },
+    "10-18": {
+      "id": "4-7",
+      "keys": {
+        "A": "C",
+        "B": "A",
+        "D": "B"
+      },
+      "oldCorrect": [
+        "B"
+      ],
+      "oldMode": "single"
+    }
+  }
+}
